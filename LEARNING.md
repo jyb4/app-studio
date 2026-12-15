@@ -19,13 +19,13 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 
 ## APP-002
 
-- Prediction: Pending.
-- Check interpretation: Pending.
-- Browser observation: Pending.
-- Keep decision: Pending.
-- Review: Pending.
-- Help/gaps: Pending.
-- Evidence links / next step: Keep APP-001 before agreeing this lesson.
+- Prediction: Before login, `GET /api/me` should show no signed-in user or return an unauthorized error. After login, it should return safe information about the signed-in user.
+- Check interpretation: The unauthenticated `GET /api/me` check would catch someone accessing the endpoint without logging in. It would not catch post-login problems such as wrong, missing, or cross-account user data.
+- Browser observation: After logging out and revisiting the private dashboard, the browser showed the Log in page.
+- Keep decision: Keep because users are sent to login after logout and cannot access the private dashboard; this protects private information and clearly tells them to log in again.
+- Review: Learner confirmed the new APP-002 excerpts were accurate to keep.
+- Help/gaps: AI clarified that this app exposes a username rather than email, kept the dashboard to a simple signed-in welcome, and created a throwaway local test account at the learner's request.
+- Evidence links / next step: [APP-002 issue #3](https://github.com/jyb4/app-studio/issues/3); full APP-002 checks passed, including actual Chromium. Next: commit and open PR.
 
 ## APP-003
 
