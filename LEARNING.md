@@ -15,7 +15,7 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 - Keep decision: Keep the revised IdeaPath homepage and its “Start Planning Your App” button.
 - Review: Learner confirmed the new APP-001 excerpts and final keep decision were accurate to keep.
 - Help/gaps: AI drafted the calm practical Guide visual direction after the learner chose IdeaPath, its visitor, promise, and archetype. Developer Mode was enabled to allow the Windows symlink-safety test to run.
-- Evidence links / next step: [APP-001 issue #1](https://github.com/jyb4/app-studio/issues/1); [Draft PR #2](https://github.com/jyb4/app-studio/pull/2); full APP-001 checks passed, including actual Chromium. Latest CI review is pending.
+- Evidence links / next step: [APP-001 issue #1](https://github.com/jyb4/app-studio/issues/1) closed when [PR #2](https://github.com/jyb4/app-studio/pull/2) merged; full APP-001 checks passed, including actual Chromium, and 2 latest CI checks passed. Next: agree APP-002 scope.
 
 ## APP-002
 
