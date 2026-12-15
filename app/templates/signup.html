@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Create account · {{ brand.name }}{% endblock %}
+{% block content %}
+<section class="form-stack" aria-labelledby="signup-title">
+  <p class="eyebrow">Your member space</p>
+  <h1 id="signup-title">Create your account</h1>
+  <p>Use a throwaway password for this local learning app.</p>
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  <form method="post" action="/signup">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label for="username">Username</label>
+    <input id="username" name="username" value="{{ username }}" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="new-password" required>
+    <button class="button" type="submit">Create account</button>
+  </form>
+  <p>Already have an account? <a href="/login">Log in</a>.</p>
+</section>
+{% endblock %}

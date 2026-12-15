@@ -6,10 +6,10 @@ actual evidence; pending is a valid state. Keep explanations/help in
 
 ## Current stage
 
-- **Current feature:** APP-001.
-- **Status:** APP-001 is merged; issue #1 is closed.
-- **Next step:** Agree the small APP-002 account-flow scope.
-- **Implementation marker:** `studio.json` records `implemented_through: 1`.
+- **Current feature:** APP-002.
+- **Status:** APP-002 implementation, checks, learner inspection, and evidence review are complete.
+- **Next step:** Commit the approved feature branch and open its pull request.
+- **Implementation marker:** `studio.json` records `implemented_through: 2`.
 
 This repository owns application code. Server/proxy changes and production
 deployment are outside these three local-development lessons. Prepared helpers
@@ -41,9 +41,9 @@ helpers; keep data local. New accounts cannot choose their role.
 
 | Decision | Agreement |
 |---|---|
-| Expected public/private behavior and account flow | Pending |
-| Valid and rejected cases to demonstrate | Pending |
-| Own issue / branch / PR | Pending |
+| Expected public/private behavior and account flow | Visitors can sign up, log in, and log out. Anonymous dashboard/API requests are rejected; signed-in members get a private dashboard that simply welcomes them. |
+| Valid and rejected cases to demonstrate | Valid signup/login returns safe user details; unauthenticated `/api/me`, wrong credentials, invalid/duplicate signup, and missing CSRF are rejected. |
+| Own issue / branch / PR | [Issue #3](https://github.com/jyb4/app-studio/issues/3) · `codex/app-002-member-accounts` · PR pending. |
 
 **Keep when:** the agreed forms/API work; duplicate/invalid signup and wrong
 credentials are rejected; passwords are hashed; authentication uses validated,
@@ -82,7 +82,7 @@ customer research or claims that a timestamp proves learning.
 | Feature | Files / own issue / PR | Actual checks and learner observations | Kept / GitHub state |
 |---|---|---|---|
 | APP-001 | `app/brand.json`, `app/static/logo.svg`, `app/templates/home.html` · [Issue #1](https://github.com/jyb4/app-studio/issues/1) · [Merged PR #2](https://github.com/jyb4/app-studio/pull/2) | Full check passed: foundation 96 passed; APP-001 contract 2 passed; real Chromium journeys 2 passed. Learner observed that the next-step button gives clear direction. | Merged; issue #1 closed; 2 latest CI checks passed |
-| APP-002 | Pending | Unfinished; explicit contracts not yet passed | Pending |
+| APP-002 | `app/features/accounts.py`, `app/templates/signup.html`, `app/templates/login.html`, `app/templates/dashboard.html` · [Issue #3](https://github.com/jyb4/app-studio/issues/3) | Full check passed: foundation 96 passed; APP-002 contract 14 passed; real Chromium journeys 2 passed. Learner observed that dashboard access redirects to login after logout. | Branch in progress; PR pending |
 | APP-003 | Pending | Unfinished; explicit contracts not yet passed | Pending |
 
 The instructor's reference branches show possible implementations. They do not
