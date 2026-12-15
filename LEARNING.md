@@ -25,14 +25,14 @@ Accuracy approval is not proof of understanding. Label simulated trials explicit
 - Keep decision: Keep because users are sent to login after logout and cannot access the private dashboard; this protects private information and clearly tells them to log in again.
 - Review: Learner confirmed the new APP-002 excerpts were accurate to keep.
 - Help/gaps: AI clarified that this app exposes a username rather than email, kept the dashboard to a simple signed-in welcome, and created a throwaway local test account at the learner's request.
-- Evidence links / next step: [APP-002 issue #3](https://github.com/jyb4/app-studio/issues/3); full APP-002 checks passed, including actual Chromium. Next: commit and open PR.
+- Evidence links / next step: [APP-002 issue #3](https://github.com/jyb4/app-studio/issues/3) closed when [PR #4](https://github.com/jyb4/app-studio/pull/4) merged; full APP-002 checks passed, including actual Chromium, and the latest PR CI check passed. Next: agree APP-003 scope.
 
 ## APP-003
 
-- Prediction: Pending.
-- Check interpretation: Pending.
-- Browser observation: Pending.
-- Keep decision: Pending.
+- Prediction: “If a regular logged-in user requests `/api/admin`, the server should return `403 Forbidden`.”
+- Check interpretation: “This check would catch a bug where a regular user is accidentally allowed to access the admin page. It would not test whether admins can access the page correctly, whether users who are not logged in are blocked, or whether the admin page itself works properly once access is granted.”
+- Browser observation: Learner screenshot showed the member denial at `/admin`; after the trusted local promotion and browser refresh, the same signed-in account showed “Admin space” and a welcome message.
+- Keep decision: Keep because when the user becomes an admin, they can access the admin page right away; this shows the website checks the role and grants access to the right people.
 - Review: Pending.
-- Help/gaps: Pending.
-- Evidence links / next step: Keep APP-002 before agreeing this lesson.
+- Help/gaps: Learner chose the simplest scope: one server-enforced admin-only page and API. AI implemented the routes and used the trusted local role command for the provided throwaway account. The initial sandbox blocked loopback test sockets, but the full check passed when run outside that sandbox.
+- Evidence links / next step: [APP-003 issue #5](https://github.com/jyb4/app-studio/issues/5) is open on `codex/app-003-admin-roles`. Full APP-003 checks passed, including actual Chromium. Next: review the complete diff, then commit and open PR.
