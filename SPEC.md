@@ -7,8 +7,8 @@ actual evidence; pending is a valid state. Keep explanations/help in
 ## Current stage
 
 - **Current feature:** APP-001.
-- **Status:** Neutral foundation; learner scope and decisions pending.
-- **Next step:** Confirm the local clone and SSH origin, run setup and try the page.
+- **Status:** APP-001 is published as a draft pull request; CI review pending.
+- **Next step:** Review the latest pull-request checks, then decide whether to merge.
 - **Implementation marker:** `studio.json` starts at `implemented_through: 0`.
 
 This repository owns application code. Server/proxy changes and production
@@ -23,10 +23,10 @@ Keep account actions honest about their unfinished state.
 
 | Decision | Agreement |
 |---|---|
-| Visitor and concrete use situation | Pending |
-| Reused IS117 brand, or name / promise / primary archetype | Pending |
-| One visible choice and visitor benefit | Pending |
-| Own issue / branch / PR | Pending |
+| Visitor and concrete use situation | People with an app idea who do not know what to build first; they start with a blank app and add features one at a time as their idea grows. |
+| Reused IS117 brand, or name / promise / primary archetype | IdeaPath — “Turn your app idea into a clear first build.” — Guide. |
+| One visible choice and visitor benefit | A step-by-step, calm Guide style helps visitors identify a first build and makes starting less confusing. |
+| Own issue / branch / PR | [Issue #1](https://github.com/jyb4/app-studio/issues/1) · `codex/app-001-branded-homepage` · [Draft PR #2](https://github.com/jyb4/app-studio/pull/2). |
 
 **Keep when:** the agreed identity is visible and usable at desktop/narrow widths;
 full foundation + APP-001 checks pass; AI review and the learner's actual check
@@ -81,7 +81,7 @@ customer research or claims that a timestamp proves learning.
 
 | Feature | Files / own issue / PR | Actual checks and learner observations | Kept / GitHub state |
 |---|---|---|---|
-| APP-001 | Pending | Not run; learner contributions pending | Pending |
+| APP-001 | `app/brand.json`, `app/static/logo.svg`, `app/templates/home.html` · [Issue #1](https://github.com/jyb4/app-studio/issues/1) · [Draft PR #2](https://github.com/jyb4/app-studio/pull/2) | Full check passed: foundation 96 passed; APP-001 contract 2 passed; real Chromium journeys 2 passed. Learner observed that the next-step button gives clear direction. | Draft PR open; latest CI review pending |
 | APP-002 | Pending | Unfinished; explicit contracts not yet passed | Pending |
 | APP-003 | Pending | Unfinished; explicit contracts not yet passed | Pending |
 
