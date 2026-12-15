@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Admin access required · {{ brand.name }}{% endblock %}
+{% block content %}
+<section class="form-stack" aria-labelledby="admin-denied-title">
+  <p class="eyebrow">Member access</p>
+  <h1 id="admin-denied-title">Admin access required</h1>
+  <p class="notice">Your signed-in account does not have permission to view this page.</p>
+  <p><a class="button" href="/dashboard">Back to member space</a></p>
+</section>
+{% endblock %}

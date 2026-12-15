@@ -6,10 +6,10 @@ actual evidence; pending is a valid state. Keep explanations/help in
 
 ## Current stage
 
-- **Current feature:** APP-002.
-- **Status:** APP-002 implementation, checks, learner inspection, and evidence review are complete.
-- **Next step:** Commit the approved feature branch and open its pull request.
-- **Implementation marker:** `studio.json` records `implemented_through: 2`.
+- **Current feature:** APP-003.
+- **Status:** APP-003 implementation and full checks are complete; reviewed learner evidence is ready for the feature commit.
+- **Next step:** Review the complete diff, commit, push, and open the APP-003 pull request.
+- **Implementation marker:** `studio.json` records `implemented_through: 3`.
 
 This repository owns application code. Server/proxy changes and production
 deployment are outside these three local-development lessons. Prepared helpers
@@ -43,7 +43,7 @@ helpers; keep data local. New accounts cannot choose their role.
 |---|---|
 | Expected public/private behavior and account flow | Visitors can sign up, log in, and log out. Anonymous dashboard/API requests are rejected; signed-in members get a private dashboard that simply welcomes them. |
 | Valid and rejected cases to demonstrate | Valid signup/login returns safe user details; unauthenticated `/api/me`, wrong credentials, invalid/duplicate signup, and missing CSRF are rejected. |
-| Own issue / branch / PR | [Issue #3](https://github.com/jyb4/app-studio/issues/3) · `codex/app-002-member-accounts` · PR pending. |
+| Own issue / branch / PR | [Issue #3](https://github.com/jyb4/app-studio/issues/3) · `codex/app-002-member-accounts` · [Merged PR #4](https://github.com/jyb4/app-studio/pull/4). |
 
 **Keep when:** the agreed forms/API work; duplicate/invalid signup and wrong
 credentials are rejected; passwords are hashed; authentication uses validated,
@@ -65,9 +65,9 @@ permissions, including for an existing session after a role change.
 
 | Decision | Agreement |
 |---|---|
-| Intended admin-only result | Pending |
-| Actual allowed/denied request evidence | Pending |
-| Own issue / branch / PR | Pending |
+| Intended admin-only result | One admin-only page and API. Anonymous visitors are redirected to login; members are denied with `403 Forbidden`, including direct requests; admins are allowed. |
+| Actual allowed/denied request evidence | A signed-in member reached `/admin` and received the admin-required `403` response. After the trusted local terminal role change, the same existing session refreshed to the Admin space. |
+| Own issue / branch / PR | [Issue #5](https://github.com/jyb4/app-studio/issues/5) · `codex/app-003-admin-roles` · PR pending. |
 
 **Keep when:** a direct request cannot bypass the role boundary, role changes
 take effect as specified, new signup remains member-only, and full cumulative
@@ -82,8 +82,8 @@ customer research or claims that a timestamp proves learning.
 | Feature | Files / own issue / PR | Actual checks and learner observations | Kept / GitHub state |
 |---|---|---|---|
 | APP-001 | `app/brand.json`, `app/static/logo.svg`, `app/templates/home.html` · [Issue #1](https://github.com/jyb4/app-studio/issues/1) · [Merged PR #2](https://github.com/jyb4/app-studio/pull/2) | Full check passed: foundation 96 passed; APP-001 contract 2 passed; real Chromium journeys 2 passed. Learner observed that the next-step button gives clear direction. | Merged; issue #1 closed; 2 latest CI checks passed |
-| APP-002 | `app/features/accounts.py`, `app/templates/signup.html`, `app/templates/login.html`, `app/templates/dashboard.html` · [Issue #3](https://github.com/jyb4/app-studio/issues/3) | Full check passed: foundation 96 passed; APP-002 contract 14 passed; real Chromium journeys 2 passed. Learner observed that dashboard access redirects to login after logout. | Branch in progress; PR pending |
-| APP-003 | Pending | Unfinished; explicit contracts not yet passed | Pending |
+| APP-002 | `app/features/accounts.py`, `app/templates/signup.html`, `app/templates/login.html`, `app/templates/dashboard.html` · [Issue #3](https://github.com/jyb4/app-studio/issues/3) · [Merged PR #4](https://github.com/jyb4/app-studio/pull/4) | Full check passed: foundation 96 passed; APP-002 contract 14 passed; real Chromium journeys 2 passed. Learner observed that dashboard access redirects to login after logout. | Merged; issue #3 closed; latest PR CI check passed |
+| APP-003 | `app/features/roles.py`, `app/templates/admin.html`, `app/templates/admin_denied.html` · [Issue #5](https://github.com/jyb4/app-studio/issues/5) | Full check passed: foundation 96 passed; cumulative contracts 18 passed; real Chromium journeys 2 passed. Learner browser check: member denied at `/admin`; same session allowed after trusted local promotion. | Branch in progress; PR pending |
 
 The instructor's reference branches show possible implementations. They do not
 establish this repository's completion or the learner's own reasoning.

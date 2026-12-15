@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Admin · {{ brand.name }}{% endblock %}
+{% block content %}
+<section class="form-stack" aria-labelledby="admin-title">
+  <p class="eyebrow">Admin access</p>
+  <h1 id="admin-title">Administration</h1>
+  <p class="notice">Welcome, {{ username }}. Your current account role allows this page.</p>
+  <p><a class="button" href="/dashboard">Back to member space</a></p>
+</section>
+{% endblock %}
