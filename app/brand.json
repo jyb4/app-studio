@@ -1,16 +1,16 @@
 {
-  "name": "Your Project",
-  "audience": "Not chosen yet",
-  "archetype": "Not chosen yet",
-  "promise": "Not chosen yet",
-  "headline": "A small idea. A real application.",
-  "summary": "This working page is your starting point. Give it a purpose and a brand, then build accounts and permissions one feature at a time.",
-  "voice": ["Not chosen yet"],
-  "design_direction": "Not chosen yet",
+  "name": "IdeaPath",
+  "audience": "People with an app idea who are unsure what to build first",
+  "archetype": "Guide",
+  "promise": "Turn your app idea into a clear first build.",
+  "headline": "Find your first clear step.",
+  "summary": "IdeaPath helps you turn an app idea into a small, practical starting point—then grow it one feature at a time.",
+  "voice": ["clear", "encouraging", "step-by-step"],
+  "design_direction": "Calm, practical guide: deep navy, warm cream and teal with spacious, readable layouts.",
   "palette": {
-    "ink": "#182C34",
-    "paper": "#F6F5EF",
-    "accent": "#285A50",
+    "ink": "#14213D",
+    "paper": "#FFF8ED",
+    "accent": "#147D78",
     "surface": "#FFFFFF"
   }
 }
